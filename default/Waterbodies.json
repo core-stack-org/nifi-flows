@@ -1,0 +1,11 @@
+{
+  "flow" : {
+    "createdTimestamp" : 1796126823315,
+    "description" : "Waterbodies data to nifi",
+    "identifier" : "Waterbodies",
+    "lastModifiedTimestamp" : 1796126823315,
+    "name" : "Waterbodies",
+    "versionCount" : 0
+  },
+  "latest" : false
+}
